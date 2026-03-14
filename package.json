@@ -1,0 +1,25 @@
+{
+  "name": "cubix",
+  "version": "1.0.0",
+  "description": "The all-in-one Rubik's Cube platform for beginners to advanced speedcubers",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "rubik",
+    "cube",
+    "speedcubing",
+    "oll",
+    "pll",
+    "timer",
+    "cfop"
+  ],
+  "author": "revanardidevs",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}
